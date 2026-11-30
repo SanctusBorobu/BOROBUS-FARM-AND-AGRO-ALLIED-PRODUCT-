@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Borobu Farms and Agro Allied Products cultivates maize, soybeans, beans, millet and sorghum, and rears poultry and pigs.">
+  <title>Borobu Farms and Agro Allied Products</title>
+  <style>
+    :root{--green:#173f2a;--green2:#285b3b;--lime:#a7c957;--cream:#f6f4ec;--ink:#1d2921;--muted:#647067;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1140px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid #e8ece7;backdrop-filter:blur(10px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--green);line-height:1.15}
+    .logo{width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:#fff;font-size:22px}
+    .brand small{display:block;font-size:10px;letter-spacing:1.5px;color:var(--muted);font-weight:700;margin-top:4px}
+    nav{display:flex;gap:25px;font-size:14px;font-weight:700;color:#34453a}
+    nav a:hover{color:var(--green2)} .nav-cta{background:var(--green);color:#fff;padding:12px 18px;border-radius:5px;font-size:14px;font-weight:700}
+    .hero{min-height:600px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(11,37,23,.88),rgba(11,37,23,.35)),url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1900&q=85') center/cover}
+    .hero-content{max-width:700px;padding:95px 0}
+    .eyebrow{color:#d2e5a5;font-size:12px;letter-spacing:2.2px;text-transform:uppercase;font-weight:800}
+    h1{font-size:clamp(40px,6vw,68px);line-height:1.07;margin:18px 0 22px;letter-spacing:-1.8px}
+    .hero p{font-size:18px;max-width:620px;color:#edf3eb;margin:0 0 32px}
+    .btn{display:inline-block;background:var(--lime);color:#172d1e;padding:14px 22px;border-radius:4px;font-weight:800;font-size:14px}
+    .btn-outline{display:inline-block;border:1px solid rgba(255,255,255,.75);color:#fff;padding:13px 21px;border-radius:4px;font-weight:700;font-size:14px;margin-left:10px}
+    section{padding:86px 0}.section-head{max-width:680px;margin-bottom:38px}.section-head .eyebrow{color:var(--green2)}
+    h2{font-size:clamp(30px,4vw,43px);line-height:1.15;letter-spacing:-.8px;color:var(--green);margin:12px 0}
+    .section-head p{color:var(--muted);margin:0}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .intro-img{min-height:390px;border-radius:8px;background:url('https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1000&q=85') center/cover}
+    .intro-copy p{color:var(--muted)}.check{display:flex;gap:12px;margin:18px 0;font-weight:700;color:#34453a}.check span{color:var(--green2);font-size:20px}
+    .products{background:var(--cream)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+    .card{background:#fff;border-radius:7px;overflow:hidden;box-shadow:0 8px 24px rgba(25,50,32,.06)}
+    .card-img{height:190px;background-size:cover;background-position:center}
+    .card-body{padding:22px}.card h3{margin:0 0 8px;color:var(--green);font-size:20px}.card p{margin:0;color:var(--muted);font-size:14px}
+    .crop1{background-image:url('https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=80')}
+    .crop2{background-image:url('https://images.unsplash.com/photo-1515543904379-3d757ope?auto=format&fit=crop&w=800&q=80')}
+    .crop3{background-image:url('https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?auto=format&fit=crop&w=800&q=80')}
+    .livestock{background:#fff}.live1{background-image:url('https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?auto=format&fit=crop&w=800&q=80')}
+    .live2{background-image:url('https://images.unsplash.com/photo-1516467508483-a7212fөмб?auto=format&fit=crop&w=800&q=80')}
+    .feature-band{background:var(--green);color:#fff;padding:58px 0}.feature-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.feature-inner h2{color:#fff;margin:0 0 8px}.feature-inner p{color:#dce8dd;margin:0}
+    .director{background:var(--cream)}.director-box{background:#fff;border-left:5px solid var(--lime);padding:32px 36px;border-radius:5px;max-width:760px}
+    .director-box h3{font-size:24px;color:var(--green);margin:0 0 4px}.director-box p{margin:0;color:var(--muted)}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px}.contact-panel{background:var(--green);color:#fff;padding:34px;border-radius:7px}.contact-panel h3{font-size:25px;margin:0 0 12px}.contact-panel p{color:#dce8dd}
+    .contact-note{border:1px solid #e2e9e2;padding:24px;border-radius:7px;color:var(--muted);background:#fbfcfa}
+    footer{background:#102d1d;color:#dce8dd;padding:30px 0;font-size:13px}.footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:800px){nav{display:none}.intro-grid,.contact-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.feature-inner{align-items:flex-start;flex-direction:column}.hero{min-height:540px}}
+    @media(max-width:540px){.cards{grid-template-columns:1fr}.hero-content{padding:75px 0}.btn-outline{margin:12px 0 0}.nav{height:68px}.brand{font-size:13px}.logo{width:38px;height:38px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">🌱</span><span>BOROBU FARMS<small>AND AGRO ALLIED PRODUCTS</small></span></a>
+    <nav><a href="#home">Home</a><a href="#about">About</a><a href="#crops">Crop Production</a><a href="#livestock">Livestock</a><a href="#contact">Contact</a></nav>
+    <a class="nav-cta" href="#contact">Get in touch</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home"><div class="wrap"><div class="hero-content">
+    <div class="eyebrow">Cultivating growth. Raising possibilities.</div>
+    <h1>Growing today for a more productive tomorrow.</h1>
+    <p>Borobu Farms and Agro Allied Products is focused on crop cultivation and livestock production, with an initial range of grains, legumes, poultry and pigs.</p>
+    <a class="btn" href="#about">Discover our farm</a><a class="btn-outline" href="#contact">Make an enquiry</a>
+  </div></div></section>
+  <section id="about"><div class="wrap intro-grid">
+    <div class="intro-img" role="img" aria-label="Agricultural field"></div>
+    <div class="intro-copy"><div class="eyebrow">Who we are</div><h2>Rooted in agriculture. Focused on growth.</h2>
+      <p>Borobu Farms and Agro Allied Products is an agricultural business engaged in cultivating essential food crops and grains, alongside rearing livestock. Our current activities include maize, soybeans, beans, millet and sorghum production, as well as poultry and pig farming.</p>
+      <div class="check"><span>✓</span> Crop and grain cultivation</div><div class="check"><span>✓</span> Poultry and pig production</div><div class="check"><span>✓</span> An expanding agro-allied focus</div>
+    </div>
+  </div></section>
+  <section class="products" id="crops"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">What we cultivate</div><h2>Crop and grain production</h2><p>Our current crop portfolio includes grains and legumes that are important to food systems and agricultural value chains.</p></div>
+    <div class="cards">
+      <article class="card"><div class="card-img crop1"></div><div class="card-body"><h3>Maize</h3><p>Maize cultivation as part of our grain production activities.</p></div></article>
+      <article class="card"><div class="card-img crop2"></div><div class="card-body"><h3>Soybeans and beans</h3><p>Legume production within our current crop portfolio.</p></div></article>
+      <article class="card"><div class="card-img crop3"></div><div class="card-body"><h3>Millet and sorghum</h3><p>Growing staple grains suited to our agricultural focus.</p></div></article>
+    </div>
+  </div></section>
+  <section class="livestock" id="livestock"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">Livestock operations</div><h2>Livestock rearing</h2><p>Alongside crop production, Borobu Farms is involved in rearing poultry and pigs as part of its livestock activities.</p></div>
+    <div class="cards">
+      <article class="card"><div class="card-img live1"></div><div class="card-body"><h3>Poultry farming</h3><p>Rearing birds as part of our livestock production activities.</p></div></article>
+      <article class="card"><div class="card-img live2"></div><div class="card-body"><h3>Pig farming</h3><p>Pig rearing within our developing livestock operations.</p></div></article>
+      <article class="card"><div class="card-img" style="background-image:url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80')"></div><div class="card-body"><h3>Integrated agriculture</h3><p>Building an agricultural business across crop and livestock production.</p></div></article>
+    </div>
+  </div></section>
+  <div class="feature-band"><div class="wrap feature-inner"><div><h2>Part of a growing agricultural future.</h2><p>Connect with Borobu Farms and Agro Allied Products to discuss enquiries and opportunities.</p></div><a class="btn" href="#contact">Contact the company</a></div></div>
+  <section class="director"><div class="wrap"><div class="section-head"><div class="eyebrow">Company leadership</div><h2>Leadership</h2></div>
+    <div class="director-box"><h3>Borobu Sanctus Godiya</h3><p>Executive Director, Borobu Farms and Agro Allied Products</p></div>
+  </div></section>
+  <section id="contact"><div class="wrap contact-grid">
+    <div><div class="eyebrow">Get in touch</div><h2>Let's talk agriculture.</h2><p style="color:var(--muted)">For business enquiries, partnership discussions or more information about our crop and livestock activities, contact Borobu Farms and Agro Allied Products.</p></div>
+    <div class="contact-panel"><h3>Contact information</h3><p>Contact details will be added once the company's official phone number, email address and business location are confirmed.</p><p><strong>Company:</strong><br>Borobu Farms and Agro Allied Products</p><p><strong>Executive Director:</strong><br>Borobu Sanctus Godiya</p></div>
+  </div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year">2026</span> Borobu Farms and Agro Allied Products. All rights reserved.</span><span>Cultivating growth. Raising possibilities.</span></div></footer>
+</body>
+</html>
